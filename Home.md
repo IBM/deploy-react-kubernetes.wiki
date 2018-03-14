@@ -24,7 +24,7 @@ By Rizchel Dayao
 
 # Demo
 
-* link to demo video
+* http://169.47.252.45:31541/
 
 # Video
 
@@ -41,7 +41,7 @@ When the reader has completed this journey, they will understand how to:
 
 # Flow
 
-![Flow](docs/source/images/architecture.png)
+https://user-images.githubusercontent.com/18426780/37428522-20ad49ea-2792-11e8-8f92-5a25786e0cd3.png
 
 1. The user accesses the application through the web interface. The user enters a movie title into the input.  
 2. The React application is rendered to the user on access.
