@@ -66,3 +66,7 @@ When the reader has completed this journey, they will understand how to:
 
 * **Container Orchestration Code Patterns**: Enjoyed this Code Pattern? Check out our other [Container Orchestration Code Patterns](https://developer.ibm.com/code/technologies/container-orchestration/).
 * **Kubernetes on IBM Cloud**: Deliver your apps with the combined the power of [Kubernetes and Docker on IBM Cloud](https://www.ibm.com/cloud-computing/bluemix/containers)
+* [React](https://reactjs.org/)
+* [Redux](https://redux.js.org/basics/usage-with-react)
+* [Docker](https://www.docker.com/)
+* [Kubernetes](https://kubernetes.io/)
