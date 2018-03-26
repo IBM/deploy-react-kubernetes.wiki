@@ -20,7 +20,7 @@ By Rizchel Dayao
 
 # Code
 
-* https://github.com/rizcheldayao/react-redux-api-example
+* https://github.com/IBM/deploy-react-kubernetes/
 
 # Demo
 
