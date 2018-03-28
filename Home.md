@@ -28,7 +28,7 @@ By Rizchel Dayao
 
 # Video
 
-* link to youtube video
+* https://youtu.be/1Lq9vW3LuH8
 
 # Overview
 
